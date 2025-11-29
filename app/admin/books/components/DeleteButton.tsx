@@ -46,7 +46,7 @@ export default function DeleteButton({book}: {book: Books}){
                 bg-red-200 text-red-700
                 border border-red-700 text-sm
                 rounded-xl
-                hover:bg-bg-red-500 hover:text-red-100
+                hover:bg-red-500 hover:text-red-100
                 ">
                     Delete
                 </Button>
